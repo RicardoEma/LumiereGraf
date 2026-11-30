@@ -290,7 +290,6 @@ footer nav ul img {
   border-radius: 20px;
   background: #0D0C0C;
   border: #F9C15B solid 3px;
-  max-width: 225px;
 }
 .cardedit img {
   width: 210px;
@@ -382,6 +381,7 @@ footer nav ul img {
   }
   .cardedit {
     height: 750px;
+    width: 400px;
   }
 }
 .carousel-custom {
