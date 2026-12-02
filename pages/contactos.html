@@ -56,30 +56,34 @@
     <main>
 <section class=" inicio">
 <h1>Nuestros Contactos</h1>
-<form action="#" method="POST" class="p-4 border rounded shadow-sm">
-<div class="row g-3">
-    
+<!--Formulario de contacto-->
+<form action="https://formsubmit.co/ricardoema86@gmail.com" method="POST" class="p-4 border rounded shadow-sm">
+  <!-- Configuración opcional de FormSubmit -->
+  <input type="hidden" name="_subject" value="Nueva consulta desde la web">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+
+  <div class="row g-3">
     <div class="col-12 col-md-6">
-       <label for="nombre" class="form-label">Nombre *</label>
-        <input type="text" class="form-control"  id="nombre" name="nombre"  placeholder="Tu nombre"  required  />
+      <label for="nombre" class="form-label">Nombre *</label>
+      <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required />
     </div>
     <div class="col-12 col-md-6">
       <label for="telefono" class="form-label">Número de teléfono *</label>
-    <input type="tel" class="form-control"  id="telefono" name="telefono" placeholder="Ej: 11 1234-5678" required  />
+      <input type="tel" class="form-control" id="telefono" name="telefono" placeholder="Ej: 11 1234-5678" required />
     </div>
-
-
     <div class="col-12">
       <label for="email" class="form-label">Email *</label>
-    <input type="email"  class="form-control"  id="email" name="email"  placeholder="correo@ejemplo.com"  required   />
+      <input type="email" class="form-control" id="email" name="email" placeholder="correo@ejemplo.com" required />
     </div>
     <div class="col-12">
-      <label for="consulta" class="form-label">Consulta *</label> <textarea class="form-control"  id="consulta" name="consulta"  rows="4"  placeholder="Escribí tu consulta acá..."  required></textarea>
+      <label for="consulta" class="form-label">Consulta *</label>
+      <textarea class="form-control" id="consulta" name="consulta" rows="4" placeholder="Escribí tu consulta acá..." required></textarea>
     </div>
     <div class="col-12 d-flex justify-content-center">
-<button type="submit" class="btn btn-primary px-5">Enviar</button>
+      <button type="submit" class="btn btn-primary px-5">Enviar</button>
     </div>
-</div>
+  </div>
 </form>
         </section>
         
