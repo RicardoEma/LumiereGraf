@@ -7,12 +7,15 @@ header {
 }
 
 .inicio {
-    @include mixins.flexcenter (column, $gap: 30px);
-    flex-direction: column;
+    @include mixins.flexcenter (column,30px);
     padding: 15px;
     p {
         display: flex;
         margin-top: 8px;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding:0 45px;
     }
 
     h1 {
@@ -20,7 +23,7 @@ header {
         font-weight: 900;
         font-size: 20px;
         text-align: center;
-       @extend %degradado-diagonal;
+    @extend %degradado-diagonal;
         img {
             height: 70%;
             width: 70%;
@@ -30,7 +33,7 @@ header {
 }
 
 .somosgrafica {
-@include mixins.flexcenter (column, $gap: 45px);
+@include mixins.flexcenter (column, 45px);
     display: flex;
 
     p {
@@ -49,6 +52,12 @@ header {
     @include mixins.flexcenter (column, $gap: 30px);
     display: flex;
     margin-top: 45px;
+}
+.flip-edit{
+    @include mixins.flexcenter (column, 30px);
+    a {
+      @include mixins.flexcenter (column, 30px);
+    }
 }
 
 

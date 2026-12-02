@@ -71,12 +71,15 @@ header {
   justify-content: center;
   align-items: center;
   gap: 30px;
-  flex-direction: column;
   padding: 15px;
 }
 .inicio p {
   display: flex;
   margin-top: 8px;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 0 45px;
 }
 .inicio h1 {
   text-decoration: underline;
@@ -115,6 +118,21 @@ header {
   gap: 30px;
   display: flex;
   margin-top: 45px;
+}
+
+.flip-edit {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.flip-edit a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
 }
 
 /*contacto*/
@@ -269,6 +287,7 @@ footer nav ul img {
 
 .navbarcustom {
   color: #F9C15B;
+  padding: 0px;
 }
 
 .ulnavbar {
@@ -391,6 +410,12 @@ footer nav ul img {
   .cardedit {
     height: 750px;
     width: 400px;
+  }
+  .carousel-img {
+    height: 900px;
+  }
+  .carousel-img img {
+    height: 900px;
   }
 }
 .carousel-custom {
