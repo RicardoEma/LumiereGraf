@@ -32,10 +32,6 @@ li {
   list-style-type: none;
 }
 
-.inicio h1, .h1proyecto, .h1nosotros {
-  background-image: linear-gradient(45deg, black, rgba(51, 50, 50, 0.7529411765));
-}
-
 @keyframes Efecto1 {
   0% {
     width: 300px;
@@ -61,6 +57,10 @@ li {
     color: black;
   }
 }
+.inicio h1, .h1proyecto, .h1nosotros {
+  background-image: linear-gradient(45deg, black, rgba(51, 50, 50, 0.7529411765));
+}
+
 header {
   padding: 2rem;
 }
@@ -157,10 +157,10 @@ header {
 /*sobre nosotros*/
 .h1nosotros {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 30px;
   margin-bottom: 60px;
 }
 
@@ -182,11 +182,12 @@ header {
 }
 
 footer {
-  flex-direction: column;
-  gap: 2px;
-  margin-top: 45px;
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  margin-top: 45px;
 }
 footer a {
   text-decoration: none;
@@ -234,6 +235,7 @@ footer nav ul img {
 .footernav a {
   display: flex;
   flex-direction: row;
+  justify-content: center;
   align-items: center;
   gap: 10px;
   font-size: 1rem;
@@ -317,7 +319,7 @@ footer nav ul img {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 15px;
   align-items: center;
   gap: 15px;
   margin: 15px 0px;

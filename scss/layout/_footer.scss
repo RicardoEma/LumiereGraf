@@ -2,20 +2,14 @@
 @use "../utilities/mixins.scss";
 
 footer {
-    flex-direction: column;
-    gap: 2px;
+    @include mixins.flexcenter (column, 2px);
     margin-top: 45px;
-    display: flex;
-    flex-direction: column;
-
     a {
         text-decoration: none;
         align-items: center;
     display: flex;
     flex-direction: column;
-
     }
-
     p {
         font-size: 1rem;
         font-weight: 600;
@@ -23,56 +17,39 @@ footer {
         color: variables.$color-letrasw;
         text-align: center;
     }
-
     article {
         align-items: center;
     display: flex;
     flex-direction: column;
-
         img {
             height: 40%;
             width: 40%;
-
-
         }
     }
-
     nav ul img {
         width: 50px;
         height: auto;
-
     }
-
 }
-
 .footernav {
     display: flex;
     flex-direction:row; 
     justify-content: center;
     align-items: center;
-
     ul{
     align-items: center;
     display: flex;
     flex-direction: column;
-    
     }
-
     li {
-
         font-size: 1.5rem;
         text-transform: uppercase;
         list-style: none;
-
     }
-
     a {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        gap: 10px;
+        @include mixins.flexcenter(row, 10px);
         font-size: 1rem;
-            
+        
     }
 }
 

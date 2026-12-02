@@ -1,5 +1,6 @@
 @use "../utilities/mixins.scss";
 @use "../utilities/keyframe";
+@use "../utilities/mixend";
 
 header {
     padding: 2rem;
@@ -77,14 +78,14 @@ header {
 }
 
 .contactos {
-    @include mixins.flexcenter(column, $gap: 30px);
+    @include mixins.flexcenter(column, 30px);
 
 
 }
 
 /*proyecto*/
 .h1proyecto {
-    @include mixins.flexcenter(column, $gap: 30px);
+    @include mixins.flexcenter(column, 30px);
     margin-bottom: 45px;
     @extend %degradado-diagonal;
 }
@@ -92,13 +93,13 @@ header {
 /*sobre nosotros*/
 
 .h1nosotros {
-    @include mixins.flexcenter;
+    @include mixins.flexcenter(column, 30px);
     margin-bottom: 60px;
     @extend %degradado-diagonal;
 }
 
 .imagenes {
-    @include mixins.flexcenter(column, $gap: 15px);
+    @include mixins.flexcenter(column,15px);
 
 
     p {

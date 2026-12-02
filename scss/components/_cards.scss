@@ -45,7 +45,7 @@
 }
 
 .rowacc {
-    @include mixins.flexcenter;
+    @include mixins.flexcenter(row, 15px);
     align-items: center;
     gap: 15px;
     margin: 15px 0px;
