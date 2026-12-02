@@ -6,6 +6,13 @@
     display: flex;
     max-width: 300px;
     flex-direction: column;
+    width: 100%;
+    height: 100%;
+    img{
+        width: 400px;
+        height: 300px;
+        border-radius: 3px;
+    }
 }
 
 .cardedit {
