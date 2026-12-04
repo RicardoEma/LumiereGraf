@@ -10,6 +10,7 @@ header {
     @include mixins.flexcenter (column,30px);
     padding: 15px;
     p {
+        
         display: flex;
         margin-top: 8px;
         align-items: center;
@@ -23,7 +24,7 @@ header {
         font-weight: 900;
         font-size: 20px;
         text-align: center;
-    @extend %degradado-diagonal;
+        @extend %degradado-diagonal;
         img {
             height: 70%;
             width: 70%;
