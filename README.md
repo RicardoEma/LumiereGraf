@@ -3,4 +3,4 @@ link web
 
  netifly : https://lumieregraf.netlify.app/ 
 
- vercel : lumieregraf.vercel.app
+ vercel : https://lumieregraf.vercel.app/
