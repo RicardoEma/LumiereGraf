@@ -32,10 +32,7 @@ footer {
     }
 }
 .footernav {
-    display: flex;
-    flex-direction:row; 
-    justify-content: center;
-    align-items: center;
+  @include mixins.flexcenter (row, 0px);
     ul{
     align-items: center;
     display: flex;

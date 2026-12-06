@@ -239,6 +239,7 @@ footer nav ul img {
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  gap: 0px;
 }
 .footernav ul {
   align-items: center;

@@ -50,7 +50,7 @@ header {
 }
 
 .indexul {
-    @include mixins.flexcenter (column, $gap: 30px);
+    @include mixins.flexcenter (column, 30px);
     display: flex;
     margin-top: 45px;
 }
@@ -110,8 +110,6 @@ header {
 
 .imagenes {
     @include mixins.flexcenter(column,15px);
-
-
     p {
         text-decoration: none;
         text-align: center;

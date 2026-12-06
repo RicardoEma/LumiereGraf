@@ -34,7 +34,6 @@
     }
 
 }
-
 .cardp {
     color: variables.$color-letras;
     text-transform: uppercase;
@@ -42,15 +41,12 @@
     display: flex;
 
 }
-
 .rowacc {
     @include mixins.flexcenter(row, 15px);
     align-items: center;
     gap: 15px;
     margin: 15px 0px;
 }
-
-
 
 .card-img-top {
     width: 270px;

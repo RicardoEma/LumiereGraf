@@ -2,7 +2,7 @@
 @use "../utilities/mixins.scss";
 
 .navbar {
-@include mixins.flexcenter(row,$gap: 10px);
+@include mixins.flexcenter(row,10px);
     padding: 20px;
     color: variables.$color-letras;
 
